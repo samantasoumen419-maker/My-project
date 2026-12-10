@@ -24,6 +24,17 @@ nav a {
     margin: 30px;
     text-decoration: none;
 }
+nav a.dashboard-button {
+    border: 1.5px solid darkslategray;
+    border-radius: 20px;
+    padding: 7px 16px;
+    transition: background-color 0.3s ease;
+}
+
+nav a.dashboard-button:hover {
+    background-color: darkslategray;
+    color: white;
+}
 
 p {
     font-size: 18px;
@@ -245,25 +256,3 @@ textarea {
     resize: vertical;
 }
 
-.dashboard-btn {
-    position: fixed;
-    top: 20px;
-    right: 25px;
-    z-index: 9999;
-    display: inline-block;
-    text-decoration: none;
-    background: #90d9a5;
-    color: #245c3b;
-    padding: 10px 25px;
-    border: 1px solid #579b6a;
-    border-radius: 25px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    pointer-events: auto;
-}
-
-.dashboard-btn:hover {
-    background: #72c98d;
-    color: white;
-}
