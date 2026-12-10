@@ -1,85 +1,199 @@
-
-* {
+body {
+    background-color: beige;
+    color: navy;
+    font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #eaf1f8;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    padding: 20px;
-}
-
-.container {
-    width: 100%;
-    max-width: 450px;
-    background: white;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
-}
-
-h1 {
+nav {
+    background-color: skyblue;
+    padding: 15px;
     text-align: center;
-    color: #263b5e;
+}
+
+nav h3 {
+    color: navy;
+    text-align: left;
+    margin-top: 0;
+    line-height: 1.5;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 18px;
+    transition: 0.3s;
+
+}
+
+nav .nav-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     margin-bottom: 10px;
 }
 
-.subtitle {
-    text-align: center;
-    color: #777;
-    margin-bottom: 25px;
+nav .con {
+    color: beige;
+    font-weight:bold;
+    text-decoration: underline;
+    text-align: left;
+    margin: 0;
 }
 
-label {
-    display: block;
-    margin: 15px 0 7px;
-    color: #333;
+.dashboard-button {
+    background-color: transparent;
+    color: white;
+    border: 1.5px solid white;
+    border-radius: 20px;
+    padding: 7px 16px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dashboard-button:hover {
+    background-color: navy;
+    border-color: navy;
+    color: white;
+}
+
+nav a:hover {
+    color: navy;
+}
+
+
+
+.name {
+    color: navy;
+    text-align: center;
+    font-size: 65px;
+    margin: 40px 0;
+}
+
+section {
+    padding: 20px 40px;
+}
+
+section h2 {
+    color: navy;
+    line-height: 1.5;
+}
+
+section p {
+    font-size: 18px;
+    line-height: 1.6;
+
+}
+
+
+.card {
+    background-color: white;
+    width: 250px;
+    margin: 20px 10px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px gray;
+    display: inline-block;
+    vertical-align: top;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+summary {
+    background-color: skyblue;
+    color: white;
+    font-size: 30px;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+summary:hover {
+    background-color:navy;
+}
+
+details ul {
+    line-height: 1.8;
+}
+
+
+footer {
+    background-color: navy;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.footer-left {
+    text-align: left;
+    width: 30%;
+}
+
+
+.footer-center {
+    text-align: center;
+    width: 40%;
+    font-size: 25px;
     font-weight: bold;
 }
 
-input, select, textarea {
+
+.footer-right {
+    text-align: right;
+    width: 30%;
+}
+
+#contactForm {
+    width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#contactForm label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#contactForm input,
+#contactForm textarea {
     width: 100%;
-    padding: 12px;
+    padding: 10px;
     border: 1px solid #ccc;
-    border-radius: 7px;
-    font-size: 14px;
-    outline: none;
+    border-radius: 5px;
+    box-sizing: border-box;
 }
 
-input:focus, select:focus, textarea:focus {
-    border-color: #5279b8;
+#contactForm textarea {
+    height: 120px;
+    resize: none;
 }
 
-textarea {
-    height: 110px;
-    resize: vertical;
-}
-
-button {
-    width: 100%;
-    padding: 14px;
+#contactForm button {
     margin-top: 20px;
-    background: #345c91;
+    padding: 10px 25px;
+    background-color: skyblue;
     color: white;
     border: none;
-    border-radius: 7px;
-    font-size: 16px;
+    border-radius: 5px;
     cursor: pointer;
 }
 
-button:hover {
-    background: #24436d;
+#contactForm button:hover {
+    background-color: navy;
 }
 
-#successMessage {
-    text-align: center;
-    color: green;
-    margin-top: 15px;
-    font-weight: bold;
-}
